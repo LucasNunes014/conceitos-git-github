@@ -6,9 +6,9 @@ Este arquivo tem como objetivo armazenar os comandos báiscos para utilização 
 Rode os comandos abaixo no terminal(cmd) do seu computador
 
 ```bash
-git config --global usar.name "Vinicius Rossi"
+git config --global usar.name "Lucas Daniel Nunes"
 
-git config --global user.email rossivini1010@gmail.com
+git config --global user.email lucas.nunes34@fatec.sp.gov.br
 ```
 
 ## Comando do Git 
